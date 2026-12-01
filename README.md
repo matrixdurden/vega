@@ -15,15 +15,23 @@
   <b>English</b> · <a href="README.tr.md">Türkçe</a>
 </p>
 
----
+## ⚡ Quick install
 
-Vega is a Minecraft launcher that gets out of your way. Pick a version, add a few mods from Modrinth, press **Play**. It downloads only what is missing, checks every file, brings its own Java, and stays tiny because the heavy lifting happens in Rust.
+**Linux / macOS**
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/matrixdurden/vega/main/install.sh | sh
 ```
 
-<sub>On Windows, see [Install](#install).</sub>
+**Windows** (PowerShell)
+
+```powershell
+irm https://raw.githubusercontent.com/matrixdurden/vega/main/install.ps1 | iex
+```
+
+---
+
+Vega is a Minecraft launcher that gets out of your way. Pick a version, add a few mods from Modrinth, press **Play**. It downloads only what is missing, checks every file, brings its own Java, and stays tiny because the heavy lifting happens in Rust.
 
 <table>
   <tr>

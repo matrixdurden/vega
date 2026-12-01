@@ -15,15 +15,23 @@
   <a href="README.md">English</a> · <b>Türkçe</b>
 </p>
 
----
+## ⚡ Hızlı kurulum
 
-Vega, ayağına dolanmayan bir Minecraft launcher'ı. Sürümünü seç, Modrinth'ten birkaç mod ekle, **Oyna**'ya bas. Sadece eksik olanı indirir, her dosyayı doğrular, Java'sını kendisi getirir. Ağır işleri Rust yaptığı için de hafif kalır.
+**Linux / macOS**
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/matrixdurden/vega/main/install.sh | sh
 ```
 
-<sub>Windows için [Kurulum](#kurulum) bölümüne bak.</sub>
+**Windows** (PowerShell)
+
+```powershell
+irm https://raw.githubusercontent.com/matrixdurden/vega/main/install.ps1 | iex
+```
+
+---
+
+Vega, ayağına dolanmayan bir Minecraft launcher'ı. Sürümünü seç, Modrinth'ten birkaç mod ekle, **Oyna**'ya bas. Sadece eksik olanı indirir, her dosyayı doğrular, Java'sını kendisi getirir. Ağır işleri Rust yaptığı için de hafif kalır.
 
 <table>
   <tr>
