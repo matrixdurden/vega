@@ -19,6 +19,12 @@
 
 Vega is a Minecraft launcher that gets out of your way. Pick a version, add a few mods from Modrinth, press **Play**. It downloads only what is missing, checks every file, brings its own Java, and stays tiny because the heavy lifting happens in Rust.
 
+```bash
+curl -fsSL https://raw.githubusercontent.com/matrixdurden/vega/main/install.sh | sh
+```
+
+<sub>On Windows, see [Install](#install).</sub>
+
 <table>
   <tr>
     <td colspan="2"><img src=".github/assets/screenshot-home.jpg" alt="A Vega profile with its mods"></td>
@@ -44,9 +50,35 @@ Vega is a Minecraft launcher that gets out of your way. Pick a version, add a fe
 - **Light.** A native Rust core and a Svelte 5 UI on the system webview, no bundled browser and no animations running in the background.
 - **Turkish and English.**
 
-## Download
+## Install
 
-Installers for Windows, macOS and Linux are on the [releases page](https://github.com/matrixdurden/vega/releases).
+One command, latest release:
+
+**Linux and macOS**
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/matrixdurden/vega/main/install.sh | sh
+```
+
+**Windows** (PowerShell)
+
+```powershell
+irm https://raw.githubusercontent.com/matrixdurden/vega/main/install.ps1 | iex
+```
+
+What it does:
+
+| System | How Vega is installed |
+| --- | --- |
+| Debian, Ubuntu, Mint | `.deb` through `apt`, so system libraries come along |
+| Fedora, openSUSE | `.rpm` through `dnf` or `zypper` |
+| Other Linux (x86_64) | AppImage in `~/.local/bin/vega`, plus an app-menu entry |
+| macOS (Apple Silicon or Intel) | `Vega.app` copied to `/Applications` |
+| Windows | The setup `.exe`, installed for the current user, no admin needed |
+
+Want a specific version? Set `VEGA_VERSION` first, for example `curl -fsSL …/install.sh | VEGA_VERSION=v0.4.0 sh`. The scripts are short and easy to read: [install.sh](install.sh), [install.ps1](install.ps1).
+
+Prefer to click? Every installer is also on the [releases page](https://github.com/matrixdurden/vega/releases).
 
 > [!WARNING]
 > Hacked clients such as Meteor are banned on most servers. Use them in single player or on servers that allow them.

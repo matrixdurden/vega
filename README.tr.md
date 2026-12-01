@@ -19,6 +19,12 @@
 
 Vega, ayağına dolanmayan bir Minecraft launcher'ı. Sürümünü seç, Modrinth'ten birkaç mod ekle, **Oyna**'ya bas. Sadece eksik olanı indirir, her dosyayı doğrular, Java'sını kendisi getirir. Ağır işleri Rust yaptığı için de hafif kalır.
 
+```bash
+curl -fsSL https://raw.githubusercontent.com/matrixdurden/vega/main/install.sh | sh
+```
+
+<sub>Windows için [Kurulum](#kurulum) bölümüne bak.</sub>
+
 <table>
   <tr>
     <td colspan="2"><img src=".github/assets/screenshot-home.jpg" alt="Modlarıyla birlikte bir Vega profili"></td>
@@ -44,9 +50,35 @@ Vega, ayağına dolanmayan bir Minecraft launcher'ı. Sürümünü seç, Modrint
 - **Hafif.** Rust çekirdek ve sistemin web görünümünde çalışan Svelte 5 arayüz. İçinde koca bir tarayıcı taşımaz, arka planda animasyon çalıştırmaz.
 - **Türkçe ve İngilizce.**
 
-## İndir
+## Kurulum
 
-Windows, macOS ve Linux kurulum dosyaları [sürümler sayfasında](https://github.com/matrixdurden/vega/releases).
+Tek komut, en son sürüm:
+
+**Linux ve macOS**
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/matrixdurden/vega/main/install.sh | sh
+```
+
+**Windows** (PowerShell)
+
+```powershell
+irm https://raw.githubusercontent.com/matrixdurden/vega/main/install.ps1 | iex
+```
+
+Ne yapar:
+
+| Sistem | Vega nasıl kurulur |
+| --- | --- |
+| Debian, Ubuntu, Mint | `apt` ile `.deb`, gereken sistem kütüphaneleri de gelir |
+| Fedora, openSUSE | `dnf` ya da `zypper` ile `.rpm` |
+| Diğer Linux (x86_64) | `~/.local/bin/vega` içine AppImage ve uygulama menüsü kaydı |
+| macOS (Apple Silicon ya da Intel) | `Vega.app` `/Applications` klasörüne kopyalanır |
+| Windows | Kurulum `.exe` dosyası, yalnızca senin kullanıcın için, yönetici izni gerekmez |
+
+Belirli bir sürüm mü istiyorsun? Önce `VEGA_VERSION` ver, örneğin `curl -fsSL …/install.sh | VEGA_VERSION=v0.4.0 sh`. Scriptler kısa ve okunması kolay: [install.sh](install.sh), [install.ps1](install.ps1).
+
+Tıklayarak kurmayı mı seversin? Tüm kurulum dosyaları [sürümler sayfasında](https://github.com/matrixdurden/vega/releases) da var.
 
 > [!WARNING]
 > Meteor gibi hile client'ları çoğu sunucuda yasaktır. Tek oyunculu ya da izin veren sunucularda kullan.
